@@ -74,9 +74,9 @@ I enjoy combining Machine Learning, Generative AI, AI Agents and Full-Stack Deve
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AvneeshChaurasia&show_icons=true&theme=tokyonight)
+<!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AvneeshChaurasia&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AvneeshChaurasia&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AvneeshChaurasia&layout=compact&theme=tokyonight) -->
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AvneeshChaurasia&theme=tokyonight)
 
