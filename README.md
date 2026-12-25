@@ -1,6 +1,4 @@
-# Hi there, I'm Avneesh Chaurasia 👋
-
-### AI/ML Engineering Student | Python Developer | Data Science | AI Agents & Generative AI
+# Hi, I'm Avneesh Chaurasia 👋
 
 I'm a CSE-AIML(2027) student passionate about building intelligent applications that solve real-world problems.
 
