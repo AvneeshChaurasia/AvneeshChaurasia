@@ -48,39 +48,9 @@ I enjoy combining Machine Learning, Generative AI, AI Agents and Full-Stack Deve
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 📂 Featured Projects
-
-### 🚦 AI-Based Road Accident Prediction & High-Risk Zone Detection
-An end-to-end machine learning application that predicts accident severity and visualizes high-risk accident zones on an interactive map.
-
-**Tech Stack:** Python, Scikit-learn, Flask, React, Leaflet
-
-- Machine learning-based accident severity prediction.
-- Interactive high-risk zone visualization.
-- Full-stack integration of trained ML models.
-
-### 🌍 Air Quality Prediction System
-A machine learning project focused on predicting air quality using regression algorithms and environmental data.
-
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn
-
-- Data preprocessing and feature analysis.
-- Regression-based prediction.
-- Model performance evaluation.
-
-### 🤖 Agent Studio – AI-Powered Inspection & Compliance
-An AI-powered application designed to support inspection reporting, safety assessments, risk analysis and compliance reviews.
-
-**Tech Stack:** React, Python, AI Agents, REST APIs
-
-- AI-driven inspection and compliance workflows.
-- Safety and risk assessment reporting.
-- Interactive inspection results and violation visualization.
 
 ---
 
@@ -103,8 +73,18 @@ An AI-powered application designed to support inspection reporting, safety asses
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/avneesh-chaurasia/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaurasiaavneesh1@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AvneeshChaurasia&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AvneeshChaurasia&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=AvneeshChaurasia&theme=tokyonight)
 
 ---
 
