@@ -2,7 +2,7 @@
 
 ### AI/ML Engineering Student | Python Developer | Data Science | AI Agents & Generative AI
 
-I'm a last-year CSE-AIML engineering student passionate about building intelligent applications that solve real-world problems.
+I'm a CSE-AIML(2027) student passionate about building intelligent applications that solve real-world problems.
 
 I enjoy combining Machine Learning, Generative AI, AI Agents and Full-Stack Development to create end-to-end AI-powered real-world solutions.
 
